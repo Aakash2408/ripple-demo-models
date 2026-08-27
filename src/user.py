@@ -6,7 +6,6 @@ class User:
 
     user_id = ""
     email = ""
-    phone_number = ""
     created_at = ""
 
     def display_name(self):
